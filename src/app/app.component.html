@@ -5,7 +5,12 @@
 
   <div>
     <ul>
-      <li><a routerLink="/intro">Introdução aos Signals</a></li>
+      <li><a routerLink="/intro">Lista de elementos</a></li>
+      <li><a routerLink="/effects">Manipulando estados fisicos</a></li>
+      <li><a routerLink="/elements">Lista de elementos</a></li>
+      <li>
+        <a routerLink="/computed-signal">Calculando a massa dos elementos</a>
+      </li>
     </ul>
   </div>
 
@@ -15,6 +20,11 @@
       alt="Descrição da Imagem"
       class="image-container"
     />
+  </div>
+
+  <div class="element-container">
+    <router-outlet name="list"></router-outlet>
+    <router-outlet name="details"></router-outlet>
   </div>
 </nav>
 
