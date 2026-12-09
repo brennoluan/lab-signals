@@ -30,3 +30,17 @@ https://github.com/user-attachments/assets/101f1546-3f9c-4d4b-9b94-3f9d4ec3a259
 ### Why Are Signals Awesome?
 
 Signals make life much simpler for Angular developers. If you're working on something where the state changes locally (e.g., selecting an item in a list, toggling a setting), signals are perfect. They are easy to create, update, and Angular does the heavy lifting of re-rendering everything for you. Plus, for those who have felt lost in the world of observables, signals provide a lighter, less complex alternative for handling state and reactivity.
+
+## Sobre o Projeto
+
+Este projeto foi desenvolvido com base no curso da Alura: [Angular: gerenciando o estado da aplicação com Signals](https://cursos.alura.com.br/app/course/angular-gerenciando-estado-signals).
+
+Principais objetivos e conceitos abordados no curso:
+
+- Construir uma aplicação educacional com atualização e mudança automática na tela
+- Entender e utilizar os sinais graváveis (`writable signals`) para armazenar informações
+- Conhecer e aplicar os sinais computados (`computed signals`)
+- Aplicar efeitos (`effects`)
+- Organizar o código com um serviço que utiliza `signals`
+- Compartilhar `signals` entre diferentes componentes
+- Otimizar aplicações Angular com `OnPush` e `untracked`
